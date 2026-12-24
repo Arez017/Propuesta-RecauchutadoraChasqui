@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Recauchutadora Chasqui</title>
+<meta name="description" content="Recauchutadora Chasqui: recauchutado de llantas en El Alto, Cochabamba y Tarija. Servicios, proceso, productos, historia y cotización.">
+<meta name="author" content="ArezDev">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&display=swap">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<!-- ============ PORTADA ============ -->
+<div class="hero" id="inicio">
+  <svg class="monte" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 400V250L150 180 290 235 430 120 520 165 610 70 700 140 790 40 900 150 990 105 1130 215 1270 160 1440 240V400Z" fill="light-dark(#2d3fa6,#18246c)"/>
+    <path d="M430 120 520 165 610 70 700 140 790 40 900 150 990 105 1060 160 1010 178 975 158 930 205 880 178 835 225 790 165 740 212 700 182 640 222 605 172 555 214 510 192 455 220 415 178 372 176Z" fill="light-dark(#fff,#cdd5f3)"/>
+    <path d="M790 40 900 150 990 105 1060 160 1010 178 975 158 930 205 880 178 835 225 800 150ZM610 70 700 140 740 212 700 182 640 222 622 150Z" fill="light-dark(#c5cef4,#9ca8dd)"/>
+    <path d="M0 400V320L240 285 520 330 860 290 1180 335 1440 295V400Z" fill="light-dark(#223188,#111a52)"/>
+  </svg>
+
+  <svg class="nube" viewBox="0 0 190 70" aria-hidden="true"><path d="M30 70a24 24 0 0 1-2-48 34 34 0 0 1 62-10 28 28 0 0 1 48 14 22 22 0 0 1 22 44Z"/></svg>
+  <svg class="nube b2" viewBox="0 0 190 70" aria-hidden="true"><path d="M30 70a24 24 0 0 1-2-48 34 34 0 0 1 62-10 28 28 0 0 1 48 14 22 22 0 0 1 22 44Z"/></svg>
+
+  <header class="w">
+    <a class="logo" href="#inicio" aria-label="Recauchutadora Chasqui, inicio">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#marca"/></svg>
+      <span><small>Recauchutadora</small><b>CHASQUI</b></span>
+    </a>
+    <nav aria-label="Secciones">
+      <a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#productos">Productos</a><a href="#historia">Historia</a><a href="#contacto">Sucursales</a>
+    </nav>
+  </header>
+
+  <div class="w g">
+    <div class="t">
+      <h1>Engomamos tus llantas desde cero</h1>
+      <p>Recauchutamos llantas de transporte pesado, flotas y maquinaria. Sale la goma gastada, entra goma nueva y tu llanta sigue trabajando.</p>
+      <a class="btn y" href="#cotizar">Pedir cotización</a>
+    </div>
+
+    <svg class="llanta" viewBox="0 0 600 590" role="img" aria-label="Llanta grande a la que se le está envolviendo una banda de goma nueva">
+      <defs>
+        <symbol id="marca" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="46" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="8 4.04"/>
+          <circle cx="50" cy="50" r="42" fill="#14191b"/><circle cx="50" cy="50" r="24" fill="#fff"/><circle cx="50" cy="50" r="10" fill="#ffce2e"/>
+        </symbol>
+        <g id="corredor" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="59" cy="25" r="4.5" fill="currentColor"/>
+          <path d="M53 38 45 56"/><path d="M53 39 64 48 74 42"/><path d="M52 39 38 38 31 48"/>
+          <path d="M45 56 59 63 56 79"/><path d="M45 56 38 69 23 70"/>
+          <path d="M53 20 41 16" stroke-width="4"/>
+        </g>
+        <!-- segunda pose del chasqui, para que corra -->
+        <g id="corredor2" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="59" cy="22" r="4.5" fill="currentColor"/>
+          <path d="M53 35 45 53"/><path d="M53 36 53 49 63 54"/><path d="M52 36 43 43 45 54"/>
+          <path d="M45 53 53 65 45 80"/><path d="M45 53 48 67 34 73"/><path d="M53 17 41 15" stroke-width="4"/>
+        </g>
+        <path id="arriba" d="M97 300A203 203 0 0 1 503 300"/>
+        <path id="abajo" d="M80 300A220 220 0 0 0 520 300"/>
+        <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="600">
+          <path class="envuelve" d="M300 570A270 270 0 1 0 46 208" pathLength="100" stroke-dasharray="100" fill="none" stroke="#fff" stroke-width="60"/>
+        </mask>
+      </defs>
+      <!-- banda que llega por el suelo -->
+      <g fill="var(--goma)"><rect x="-3000" y="550" width="3302" height="27"/>
+        <path class="suelo" d="M-3000 583H300" stroke="var(--goma)" stroke-width="14" stroke-dasharray="26 9" stroke-dashoffset="9"/></g>
+      <rect x="-3000" y="546" width="3300" height="8" fill="var(--gum)"/>
+      <!-- camión que pasa sobre la goma y se va detrás de la llanta -->
+      <g class="camion">
+        <path d="M0 478h98v52H0z" fill="#ffce2e"/><path d="M102 494h28l16 20v16h-44z" fill="#fff"/><path d="M116 500h11l11 14h-22z" fill="#2d3fa6"/><path d="M-2 528h150v6H-2z" fill="#14191b"/>
+        <text x="49" y="511" font-family="Archivo,Arial,sans-serif" font-size="19" font-weight="900" font-style="italic" text-anchor="middle" fill="#14191b">CHASQUI</text>
+        <g fill="#c3cbea" stroke="#14191b" stroke-width="7"><g id="rdas"><circle class="rueda" cx="22" cy="533" r="10" stroke-dasharray="9 1.5"/><circle class="rueda" cx="50" cy="533" r="10" stroke-dasharray="9 1.5"/><circle class="rueda" cx="124" cy="533" r="10" stroke-dasharray="9 1.5"/></g></g>
+      </g>
+      <!-- casco y goma de unión -->
+      <circle cx="300" cy="300" r="250" fill="#343b45"/>
+      <circle cx="300" cy="300" r="248" fill="none" stroke="var(--gum)" stroke-width="11"/>
+      <!-- banda enrollada -->
+      <g mask="url(#m)" fill="none" stroke="var(--goma)">
+        <circle cx="300" cy="300" r="264" stroke-width="27"/>
+        <circle cx="300" cy="300" r="283" stroke-width="14" stroke-dasharray="26 8.865" class="dientes"/>
+      </g>
+      <!-- costado -->
+      <circle cx="300" cy="300" r="234" fill="none" stroke="var(--goma)" stroke-width="3"/>
+      <circle cx="300" cy="300" r="180" fill="none" stroke="var(--goma)" stroke-width="3"/>
+      <g class="gira" fill="#fff" font-family="Archivo,Arial,sans-serif" font-weight="850" style="font-stretch:125%" text-anchor="middle">
+        <text font-size="38" letter-spacing="7"><textPath href="#arriba" startOffset="50%">CHASQUI</textPath></text>
+        <text font-size="25" letter-spacing="4"><textPath href="#abajo" startOffset="50%">RECAUCHUTADORA</textPath></text>
+      </g>
+      <!-- aro -->
+      <circle cx="300" cy="300" r="164" fill="light-dark(#f3f5fc,#aab3d3)"/>
+      <circle cx="300" cy="300" r="150" fill="light-dark(#cbd2ea,#8791b8)"/>
+      <g class="gira" fill="var(--goma)">
+        <circle cx="300" cy="184" r="19"/><circle cx="382" cy="218" r="19"/><circle cx="416" cy="300" r="19"/><circle cx="382" cy="382" r="19"/><circle cx="300" cy="416" r="19"/><circle cx="218" cy="382" r="19"/><circle cx="184" cy="300" r="19"/><circle cx="218" cy="218" r="19"/>
+      </g>
+      <circle cx="300" cy="300" r="84" fill="#ffce2e"/>
+      <g fill="#14191b" font-family="Archivo,Arial,sans-serif" text-anchor="middle"><text x="300" y="277" font-size="25" font-weight="700">Desde</text><text x="300" y="330" font-size="54" font-weight="900" style="font-stretch:110%">1950</text></g>
+    </svg>
+  </div>
+</div>
+
+<main>
+<!-- ============ SERVICIOS ============ -->
+<section class="b ama" id="servicios"><div class="w">
+  <div class="cab"><h2>Lo que hacemos con el caucho</h2></div>
+  <ul class="serv" id="serv"></ul>
+</div></section>
+
+<!-- ============ PROCESO ============ -->
+<section class="b" id="proceso"><div class="w">
+  <div class="cab"><h2>Así vuelve a tener goma tu llanta</h2>
+  <p>El casco es el cuerpo de la llanta y suele aguantar más que la goma que pisa el suelo. Por eso se cambia solo lo que se gastó.</p></div>
+  <ol class="pasos" id="pasos"></ol>
+  <p class="nota">Este es el proceso general del recauchutado. El trabajo exacto depende del estado y la medida de tu llanta.</p>
+</div></section>
+
+<!-- ============ ¿SIRVE? ============ -->
+<section class="b sirve" id="sirve"><div class="w">
+  <div class="cab"><h2>Mira tu llanta antes de traerla</h2>
+  <p>No toda llanta se puede recauchutar. Con estas señales ya te haces una idea.</p></div>
+  <div class="g">
+    <div><h3>Buena señal</h3><ul id="si"></ul></div>
+    <div><h3>Mala señal</h3><ul id="no"></ul></div>
+  </div>
+  <p class="fin">La última palabra la tiene la revisión en el taller: hay daños que no se ven por fuera.</p>
+</div></section>
+
+<!-- ============ PRODUCTOS ============ -->
+<section class="b" id="productos"><div class="w">
+  <div class="cab"><h2>También fabricamos para otros talleres</h2>
+  <p>Los mismos materiales que usa Chasqui, para recauchutadoras, fábricas de calzado y canchas.</p></div>
+  <ul class="prod" id="prod"></ul>
+</div></section>
+
+<!-- ============ HISTORIA ============ -->
+<section class="b azul" id="historia" style="overflow:clip"><div class="w">
+  <div class="cab"><h2>La posta pasó de mano en mano</h2>
+  <p>Los chasquis eran los mensajeros del Tawantinsuyu y corrían por relevos. En este taller, el oficio también se fue pasando.</p></div>
+  <ol class="posta" id="posta"></ol>
+</div></section>
+
+<!-- ============ MEDIO AMBIENTE ============ -->
+<section class="b ama amb"><div class="w g">
+  <div class="cab"><h2>Una llanta menos en el botadero</h2>
+  <p>Los restos de goma del raspado se recuperan y vuelven como suelas, protectores y otros productos. Y parte del caucho sale de plantaciones propias en el Chapare.</p>
+  <p class="prop">Cifras de la página anterior de Chasqui (2015), por actualizar.</p></div>
+  <dl class="cif">
+    <div><dt>de material nuevo lleva una llanta recauchutada</dt><dd>25%</dd></div>
+    <div><dt>de la materia prima, casi, es de fabricación propia</dt><dd>20%</dd></div>
+    <div><dt>hectáreas forestadas</dt><dd>+10</dd></div>
+    <div><dt>plantas en crecimiento</dt><dd>+5.000</dd></div>
+  </dl>
+</div></section>
+
+<!-- ============ PREGUNTAS ============ -->
+<section class="b" id="preguntas"><div class="w">
+  <div class="cab"><h2>Lo que más se pregunta</h2></div>
+  <div class="faq">
+    <div><h3>¿Engomar, recauchutar y reencauchar son lo mismo?</h3><p>En la calle se usan para lo mismo: ponerle goma nueva a una llanta gastada que todavía tiene el casco sano.</p></div>
+    <div><h3>¿Cuánto cuesta?</h3><p>Depende de la medida, la cantidad y si el casco necesita reparación. Mándanos esos datos y te pasamos el precio.</p></div>
+    <div><h3>¿Cuántas veces se puede hacer?</h3><p>Lo decide el casco, no un número fijo. Mientras más sano lo mantengas, más opciones tiene de volver a engomarse.</p></div>
+    <div><h3>¿Cómo hago que dure más?</h3><p>Revisa la presión en frío, no sobrecargues y no esperes a que la llanta quede lisa para traerla.</p></div>
+    <div><h3>¿En qué eje la pongo?</h3><p>Consúltalo al recogerla. Depende del vehículo, la carga y la ruta, y la dirección es el lugar más delicado.</p></div>
+    <div><h3>¿Dónde veo la medida?</h3><p>Está escrita en el costado de la llanta, con un formato como 295/80R22.5 o 185/65R15.</p></div>
+  </div>
+</div></section>
+</main>
+
+<!-- ============ CONTACTO ============ -->
+<section class="b con azul" id="contacto"><div class="w g">
+  <div><h2>Encuéntranos</h2>
+    <ul class="sedes" id="sedes"></ul>
+    <dl class="datos">
+      <div><dt>WhatsApp</dt><dd data-d="whatsapp">Por confirmar</dd></div>
+      <div><dt>Correo</dt><dd data-d="correo"></dd></div>
+      <div><dt>Horario</dt><dd data-d="horario">Por confirmar</dd></div>
+    </dl>
+    <p class="prop">Direcciones, teléfonos y correo de la página anterior (2015), por confirmar.</p>
+  </div>
+  <form id="f"><span id="cotizar"></span>
+    <div><h3 style="font-size:26px">Pide tu cotización</h3><p style="margin-top:6px">Llena los datos y el mensaje se arma solo.</p></div>
+    <label class="m" for="veh">Vehículo<select id="veh"><option>Camión</option><option>Bus</option><option>Minibús</option><option>Camioneta</option><option>Auto</option><option>Maquinaria o minería</option><option>Flota de vehículos</option><option>Otro</option></select></label>
+    <label class="m" for="cant">Cantidad de llantas<input id="cant" type="number" min="1" max="999" value="2" inputmode="numeric"></label>
+    <label for="med">Medida<input id="med" placeholder="Ej.: 295/80R22.5" autocomplete="off"></label>
+    <label for="est">¿Cómo están?<textarea id="est" placeholder="Ej.: gastadas parejo, sin cortes"></textarea></label>
+    <p id="msj" aria-live="polite"></p>
+    <div class="ac"><a class="btn" id="wa" href="https://wa.me/" target="_blank" rel="noopener">Abrir en WhatsApp</a><button class="btn sec" id="cop" type="button">Copiar mensaje</button></div>
+    <p id="aviso" role="status"></p>
+  </form>
+</div></section>
+<footer><div class="w"><a class="logo" href="#inicio"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#marca"/></svg><span><small>Recauchutadora</small><b>CHASQUI</b></span></a><button id="pausa" type="button">Pausar animaciones</button><span>Recauchutado de llantas en Bolivia<br><small class="firma">Página hecha por <b>ArezDev</b></small></span></div></footer>
+
+<!-- Marca de agua de ArezDev (se esconde al llegar al pie, donde ya está la firma) -->
+<div id="marca-agua" aria-hidden="true">ArezDev</div>
+<div id="ruta" aria-hidden="true"><i></i><svg viewBox="0 0 100 100"><use href="#marca"/></svg></div>
+
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
